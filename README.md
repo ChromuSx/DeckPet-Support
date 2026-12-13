@@ -2,6 +2,8 @@
 
 Raise Pip, a pixel art chick who lives on your **Stream Deck +**. Give Pip a cuddle from your usual profile, catch stars or send your chick on a trip to collect postcards.
 
+[Watch the 32-second gameplay trailer](media/deck-pet-promo.mp4)
+
 ## Get help or share feedback
 
 - [Report a bug or ask for help](https://github.com/ChromuSx/DeckPet-Support/issues/new?template=01-problem.md)
